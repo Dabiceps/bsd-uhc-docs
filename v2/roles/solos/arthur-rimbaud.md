@@ -1,28 +1,32 @@
-# Arthur Rimbaud
+# Rimbaud
 
 ![](<../../.gitbook/assets/image (1).png>)
 
+{% hint style="info" %}
+**Puissance** : ★★★ Fort · **Style** : Duelliste · **Cœurs** : 12
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne **SEUL**, ou avec Verlaine si leur Lien est rempli (victoire à deux).
+Il gagne **SEUL**, ou avec Verlaine si le Lien « Les partenaires » est rempli (victoire à deux).
 
-### Pouvoir : Illuminations
+### Objet : Gant _(cuir)_
 
-**Objet : Gant de l'espace** _(menu)_
+* **Sous-espace** _(menu)_ : une bulle de 8 blocs de rayon pendant 20 secondes. Personne ne peut y entrer ni en sortir : les joueurs sont repoussés au bord. Rechargement 8 min.
+* **Couloir** _(menu)_ : téléportation de 12 blocs vers l'avant. Rechargement 2 min.
 
-* **Sous-espace** : en frappant un joueur avec le Gant, il l'aspire avec lui dans une arène de sous-espace (une petite salle fermée) pour un duel 1 contre 1 de 20 secondes. Personne ne peut entrer ni intervenir. À la fin, les deux reviennent à leur position de départ. Rechargement 10 minutes.
-* **Couloir** : il ouvre un passage dans le sous-espace et se téléporte à 15 blocs dans la direction regardée. Rechargement 3 minutes.
+#### Passifs
 
-#### Spécificités
+* **Frileux** : −15 % de dégâts subis en armure complète (n'importe quel métal).
 
-* **Frileux** : dans les biomes froids (neige, taïga), il prend 10 % de dégâts en moins ; dans les déserts, 10 % de plus.
-* **Amnésique** : il ne connaît personne au début. Quand il frappe Chûya pour la première fois, il le reconnaît et reçoit son pseudo.
+#### Duo : Les partenaires (avec Verlaine)
 
-#### Duo
-
-* **Les partenaires** (avec Verlaine) : une fois le Lien rempli, ils gagnent ensemble, et Rimbaud peut emmener Verlaine dans son sous-espace pour un 2 contre 1 (une fois par épisode).
+* Une fois le Lien rempli (voir Mécaniques), Rimbaud et Verlaine peuvent gagner ensemble, en une seule équipe solo.
 
 #### Éveil
 
-1. Gagner un duel de sous-espace (l'adversaire en sort sous 5 cœurs) → 1 pomme d'or.
-2. Frapper Chûya **ou** remplir le Lien → **Illuminations** : il retrouve la mémoire ; le sous-espace dure 25 secondes et le Couloir se recharge en 2 minutes.
+* **Objectif** : gagner 2 duels dans le Sous-espace → **Récompense** : la bulle dure 30 secondes.
+
+#### Conseil
+
+* Le Sous-espace transforme un combat de groupe en duel : enferme-toi avec la cible que tu veux battre. Le Couloir te sort d'un mauvais pas.

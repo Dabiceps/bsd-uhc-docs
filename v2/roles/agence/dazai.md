@@ -2,35 +2,37 @@
 
 <figure><img src="https://images.gitbook.com/__img/dpr=2,width=760,onerror=redirect,format=auto,signature=71875386/https%3A%2F%2Fcontent.gitbook.com%2Fcontent%2FyA8FuexRg3FrvNRqwjIE%2Fblobs%2FIW19b6kgqhRrboxq8TF6%2FDazai.jpeg" alt=""><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Puissance** : ★★★ Fort · **Style** : Contrôle / info · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **L'AGENCE** ou avec **LA MAFIA PORTUAIRE**
+Il gagne avec **L'AGENCE**.
 
-### Objet : Bandages
+### Objet : Bandages _(papier)_
 
-* **La Déchéance d'un homme** _(en frappant)_ : un joueur frappé avec les Bandages perd l'usage de son objet de pouvoir pendant 90 secondes, et ses effets en cours s'arrêtent (transformation, Corruption, zone...). Rechargement 6 minutes.
-* **Le cerveau** _(menu)_ : une fois par épisode, Dazai choisit un joueur qu'il voit. S'il reste à moins de 10 blocs de lui pendant 30 secondes, il obtient son aura (gentil, méchant ou neutre).
-* **Plan à long terme** _(menu, une fois par partie)_ : il écrit une prédiction : « \[pseudo] mourra avant la fin de l'épisode ». Si elle se réalise, il reçoit le rôle du tueur et 1 Page du Livre.
+* **Toucher** _(en frappant avec les Bandages)_ : la cible ne peut plus utiliser son objet de pouvoir pendant 60 secondes, et ses effets de pouvoir en cours s'arrêtent (transformation, jauge active, zone). Rechargement 5 minutes.
+* **Le Cerveau** _(menu, 1 fois par épisode)_ : s'il reste 30 secondes cumulées à moins de 10 blocs d'un joueur choisi, il apprend son camp.
+* **Plan à long terme** _(menu, 1 fois par partie)_ : il prédit « [pseudo] mourra avant la fin de l'épisode ». Si c'est juste et que le tueur n'est ni Dazai ni un membre de l'Agence, il apprend le rôle du tueur et gagne 2 Pages.
 
-#### Spécificités
+#### Passifs
 
-* **Annulation passive** : les capacités des autres rôles qui le ciblent (infos, malédictions, morsure, contrôles...) n'ont aucun effet sur lui. Le joueur qui l'a visé reçoit « ??? ».
-* **Revers de la médaille** : il ne peut pas être soigné par Yosano, ni aidé par Fukazawa ou par les missions de l'Agence.
-* **Contre Shibusawa** : un coup de Bandages fait perdre à Shibusawa ses objets volés pendant 2 minutes.
-* **Amateur de rivières** : il ne prend jamais de dégâts de noyade.
-* Dès l'annonce des rôles, il connaît le pseudo d'Atsuchi, qu'il a sauvé.
+* **La Déchéance d'un homme** : il est immunisé aux effets négatifs des capacités (contrôles, marques, malédictions, morsure, conversion) et aux infos, qui renvoient « ??? » (voir Mécaniques, Annulation). Contrepartie : aucune capacité ne peut le soigner.
+* **Noyade** : il ne subit aucun dégât de noyade.
 
-#### Duos
+#### Duo : Double Noir (avec Chûya)
 
-* **Double Noir** (avec Chûya) : une fois le Lien rempli, Dazai peut arrêter la Corruption de Chûya en le frappant avec ses Bandages. Chûya garde son bonus de dégâts mais ne perd plus de cœurs.
-* **Les amis du Lupin** (avec Ango) : une fois le Lien rempli, ils peuvent, une fois par épisode, s'échanger une info de leur Journal (menu).
+* Pouvoir à 100 % : il peut stopper la perte de cœurs d'**Arahabaki** en frappant Chûya avec les Bandages (Chûya garde le bonus). Les deux gagnent +10 % de dégâts quand ils sont à moins de 15 blocs l'un de l'autre. Voir Liens dans Mécaniques.
 
-#### Changement de camp
+#### Duo : Les amis du Lupin (avec Ango)
 
-Ogai peut le faire revenir dans la Mafia (voir son rôle). Ce choix ne dépend pas de Dazai. Si Oda meurt alors que Dazai est dans la Mafia, Dazai peut choisir de revenir à l'Agence.
+* Pouvoir à 100 % : 1 fois par épisode, ils s'échangent une info de leur Journal. Voir Liens dans Mécaniques.
 
 #### Éveil
 
-1. Toucher avec les Bandages 3 joueurs différents → 1 pomme d'or.
-2. Remplir Double Noir **ou** Les amis du Lupin → **Le Démon prodige** : rechargement des Bandages 6 → 4 minutes.
+* **Objectif** : toucher 3 joueurs différents avec les Bandages → **Récompense** : le rechargement du **Toucher** passe de 5 à 3 minutes.
 
+#### Conseil
+
+* Le **Plan à long terme** est une arme d'information : prédis une mort que tu as des raisons de croire proche.

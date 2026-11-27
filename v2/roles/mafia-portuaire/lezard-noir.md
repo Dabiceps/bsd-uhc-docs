@@ -1,26 +1,29 @@
 # Lézard Noir
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Escouade · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-Rôle répétable : il peut y avoir plusieurs Lézards Noirs dans une partie (voir Compositions). Ils servent à compléter la Mafia dans les grosses parties.
+### Objet : Fusil _(arc Puissance I, incassable)_
 
-### Objet : Fusil des Lézards
+* **Couverture** _(menu, 1 fois par épisode)_ : un allié qu'il connaît à moins de 10 blocs gagne −15 % de dégâts subis pendant 30 s.
 
-**Spécialité** : à l'annonce des rôles, chaque Lézard Noir reçoit une spécialité au hasard, pour que deux Lézards ne jouent pas pareil :
+#### Passifs
 
-* **Tireur** — Rafale _(menu)_ : il tire 3 flèches rapides devant lui (0,5 cœur chacune). Rechargement 2 minutes.
-* **Démolisseur** — Petite charge _(menu)_ : 1,5 cœur dans un rayon de 3 blocs, 1 seconde après le lancer. Rechargement 3 minutes.
-* **Infirmier** — Premiers soins _(menu)_ : soigne 2 cœurs à un membre de la Mafia qu'il connaît, à moins de 5 blocs. Rechargement 5 minutes.
+* **Escouade** : +10 % de dégâts par autre Lézard ou Hirotsu à moins de 10 blocs (maximum +20 %).
 
-Tous les Lézards ont aussi la **Couverture** _(menu)_ : une fois par épisode, il désigne un membre de la Mafia qu'il connaît à moins de 10 blocs, qui prend 15 % de dégâts en moins pendant 15 secondes.
+#### Au départ
 
-#### Spécificités
-
-* Dès l'annonce des rôles, il connaît le pseudo d'Hirotsu et celui des autres Lézards Noirs. Si Hirotsu meurt, les Lézards Noirs reçoivent le pseudo de Gin.
+* Il connaît Hirotsu et les autres Lézards.
 
 #### Éveil
 
-1. Rejoindre Hirotsu après 2 de ses Ordres aux Lézards → 1 cœur permanent.
-2. Survivre jusqu'à la 90e minute → **Promu** : il devient Cadre (comme une Promotion d'Ogai, sans en consommer une).
+* **Objectif** : être promu Cadre par Ogai, ou survivre jusqu'à la 60e minute → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* Reste groupé avec les autres Lézards : seul tu es discret, en escouade tu deviens dangereux. Ce rôle peut exister en plusieurs exemplaires.

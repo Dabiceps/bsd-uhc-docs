@@ -1,23 +1,27 @@
-# Motojiro
+# Motojirō
 
 ![](<../../.gitbook/assets/motojiro (1).jpg>)
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Explosifs · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-### Pouvoir : Citron
+### Objet : Panier de citrons
 
-**Objet : Panier de citrons** _(menu)_. Il reçoit 1 citron par épisode (maximum 3 en stock).
+* **Citron** _(clic droit)_ : lance un citron qui explose 1,5 s après l'impact : 1,5 cœur dans un rayon de 3 blocs, sans casser de bloc. 1 citron toutes les 3 min, 3 au maximum.
 
-* **Lancer** : le citron (une boule de neige jaune) explose à l'impact au bout de 1,5 seconde (il clignote et siffle) : 2 cœurs dans un rayon de 3 blocs, sans casser de blocs.
-* **Piège** : il pose un citron caché sur un bloc. Le premier joueur (autre que lui) qui passe dessus le déclenche après 1 seconde. Un seul piège actif à la fois.
+#### Passifs
 
-#### Spécificités
-
-* Il est immunisé contre les explosions (TNT, creepers, citrons et charges du Mafieux à la bombe). Il connaît le pseudo d'Ogai.
+* **Artificier** : immunisé aux explosions.
 
 #### Éveil
 
-1. Toucher 3 joueurs avec ses citrons → 1 pomme d'or.
-2. Un piège qui touche un joueur → **Grand Citron** : une fois par partie, un citron de rayon 5 blocs (2 cœurs).
+* **Objectif** : toucher 5 joueurs avec des citrons → **Récompense** : +2 cœurs permanents et 4 citrons au maximum.
+
+#### Conseil
+
+* Lance tes citrons sur des groupes : l'explosion touche tout le monde dans le rayon, et tu ne crains pas la tienne.

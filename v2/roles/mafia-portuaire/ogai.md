@@ -2,30 +2,29 @@
 
 ![](../../.gitbook/assets/Ogai.jpg)
 
+{% hint style="info" %}
+**Puissance** : ★★★ Fort · **Style** : Chef / invocateur · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-### Pouvoir : Vita Sexualis
+### Objet : Scalpel _(cisailles)_
 
-**Objet : Scalpel** _(menu)_
+* **Élise** _(menu)_ : invoque Élise, un zombie bébé nommé (10 cœurs, il ne brûle pas) pendant 45 s. Elle attaque le dernier joueur frappé par Ogai (1 cœur par coup). Rechargement 6 min.
+* **Chirurgie** _(en frappant un allié de la Mafia, 1 fois par épisode)_ : lui rend 3 cœurs.
+* **Promotion** _(menu, 2 fois par partie)_ : un mafieux qu'il connaît devient Cadre (+1 cœur permanent).
 
-* **Élise** : invoque Élise (un zombie bébé nommé, cri d'alerte à l'apparition) pendant 45 secondes. Elle attaque la dernière cible qu'Ogai a frappée et inflige 1 cœur par coup. Rechargement 8 minutes.
-* **Promotion** : une fois par épisode, il nomme Cadre un membre de la Mafia qu'il connaît : celui-ci gagne 1 cœur permanent (3 Cadres maximum par partie).
-* **Recrutement** : s'il frappe Dazai alors que celui-ci a moins de 4 cœurs, il peut le faire revenir dans la Mafia via le menu. Dazai change de camp et garde ses pouvoirs. Une seule tentative par partie.
+#### Au départ
 
-#### Chef de mission
-
-Ogai est le chef de la Mafia : il reçoit le Dossier des Contrats à chaque épisode (voir Mécaniques).
-
-#### Spécificités
-
-* **Solution optimale** : quand un membre de la Mafia qu'il connaît meurt, Ogai reçoit 1 Page du Livre.
-* Dès l'annonce des rôles, il connaît les pseudos de Chûya, Akutagawa et Kôyô.
-* **Cannibalisme** : si Fyodor est en vie à la 40e minute, Ogai et Fukazawa sont infectés (voir Mécaniques).
+* Il connaît Chûya et 2 autres mafieux au hasard.
+* Chef : il reçoit le Dossier de mission de la Mafia (voir Mécaniques).
 
 #### Éveil
 
-1. Réussir 2 Contrats → 1 pomme d'or.
-2. Nommer 3 Cadres → **Élise capricieuse** : Élise dure 60 secondes et ne subit aucun recul.
+* **Objectif** : réussir 2 missions de la Mafia → **Récompense** : Élise dure 60 s et frappe à 1,5 cœur.
 
+#### Conseil
+
+* Garde la Promotion pour un mafieux fiable et reste près de tes alliés : la Chirurgie les remet en selle en plein combat.

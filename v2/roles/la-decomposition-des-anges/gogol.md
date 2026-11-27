@@ -1,27 +1,23 @@
 # Gogol
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Mobilité / trahison · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il commence avec **LA DÉCOMPOSITION DES ANGES**, mais peut devenir **SOLO** (voir Liberté).
+Il commence avec **LA DÉCOMPOSITION DES ANGES**, mais peut devenir **SOLO** (voir **Liberté**).
 
-### Pouvoir : Le Manteau
+### Objet : Manteau _(plastron en cuir blanc, porté)_
 
-**Objet : Manteau du clown** _(menu)_
-
-* **Portails** : il place un portail A puis un portail B (à moins de 50 blocs l'un de l'autre). Pendant 60 secondes, n'importe quel joueur qui entre dans l'un ressort par l'autre (projectiles compris). Rechargement 6 minutes.
-* **Tour de passe-passe** : il glisse la main dans un portail et vole l'objet tenu en main par un joueur à moins de 3 blocs de l'autre portail (hors objets de pouvoir). Une fois par épisode.
-
-#### Liberté
-
-À partir de la 60e minute, il peut choisir Liberté dans le menu : il trahit la Décomposition, devient solo, reçoit le pseudo de Fyodor et gagne 3 cœurs permanents. Il doit alors gagner seul. Fyodor est prévenu.
-
-#### Spécificités
-
-* Il connaît le pseudo de Fyodor au bout de 30 minutes.
-* **Clownesque** : ses kills sont annoncés avec un message de blague à la place du message habituel.
-* **Le Dilemme du Clown** : quand cet événement a lieu, c'est lui qui choisit l'un des deux joueurs liés.
+* **Portails** _(menu)_ : deux portails à moins de 30 blocs l'un de l'autre pendant 30 secondes. Tout le monde peut les emprunter. Rechargement 5 min.
+* **Échange de place** _(menu)_ : il échange sa position avec le joueur visé à 20 blocs. Rechargement 4 min.
+* **Liberté** _(menu, à partir de 60 min)_ : il quitte la Décomposition et devient solo (+2 cœurs permanents). Fyodor est prévenu.
 
 #### Éveil
 
-1. Faire passer 5 joueurs par ses portails → 1 Page du Livre.
-2. Choisir Liberté **ou** rester fidèle jusqu'à la 90e minute → **Le Manteau** : portails de 75 secondes, jusqu'à 80 blocs d'écart.
+* **Objectif** : 5 joueurs ont emprunté ses portails → **Récompense** : rechargements −25 %.
+
+#### Conseil
+
+* Les portails servent à fuir comme à piéger. Garde Liberté en réserve : à partir de la 60e minute, décide si ton camp est en train de gagner ou non.

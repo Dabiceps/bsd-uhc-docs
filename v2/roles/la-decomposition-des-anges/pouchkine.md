@@ -1,28 +1,22 @@
 # Pouchkine
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Poison / info · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA DÉCOMPOSITION DES ANGES**
+Il gagne avec **LA DÉCOMPOSITION DES ANGES**.
 
-### Pouvoir : Un festin pendant la peste
+### Objet : Seringue _(fiole)_
 
-Alexandre Pouchkine répand une épidémie sur une zone.
-
-**Objet : Seringue** _(menu)_
-
-* **Peste** : il libère la maladie dans un rayon de 8 blocs autour de lui (nuage vert visible). Les joueurs touchés sont infectés : ils perdent un demi-cœur toutes les 45 secondes, jusqu'à 3 cœurs au total. Rechargement 10 minutes.
-* **Diagnostic** : il voit en permanence la liste des infectés et leur distance.
-
-#### Guérison
-
-Un infecté guérit s'il mange une pomme d'or, ou immédiatement pour tous si Pouchkine meurt. Les infectés ne savent pas qui est Pouchkine, mais reçoivent le message « Vous avez été infecté ».
-
-#### Spécificités
-
-* **Lâche** : il a 8 cœurs, mais gagne +15 % de vitesse pendant 5 secondes chaque fois qu'il prend un coup.
-* Il connaît le pseudo de Fyodor. Lui et ses alliés de la Décomposition sont immunisés contre sa Peste.
+* **Peste** _(menu)_ : les joueurs à moins de 8 blocs sont infectés. Les membres de la Décomposition ne sont pas touchés. Les infectés perdent ½ cœur toutes les 30 secondes, 2 cœurs au maximum. Une pomme d'or guérit. Rechargement 8 min.
+* **Diagnostic** _(menu)_ : il voit la liste des infectés et leur distance.
 
 #### Éveil
 
-1. Infecter 4 joueurs → 1 Page du Livre.
-2. Un infecté meurt avant d'avoir guéri → **Festin pendant la peste** : pendant 2 minutes après sa prochaine Peste, les infectés ne peuvent pas guérir avec une pomme d'or.
+* **Objectif** : infecter 6 joueurs → **Récompense** : +2 cœurs permanents, et la Peste fait 3 cœurs au maximum.
+
+#### Conseil
+
+* Lance la Peste au milieu d'un groupe, puis suis les infectés avec Diagnostic pour achever ceux qui s'affaiblissent.

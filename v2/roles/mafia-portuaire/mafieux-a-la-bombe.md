@@ -2,25 +2,23 @@
 
 ![](../../.gitbook/assets/image.png)
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Pièges · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-### Objet : Détonateur
+### Objet : Détonateur _(levier)_
 
-* **Charges** _(menu)_ : il reçoit 1 charge par épisode (3 au maximum). Il peut poser une charge n'importe où ; elle émet un bip audible à 8 blocs.
-* **Mise à feu** _(menu)_ : il fait exploser une charge à distance. 10 secondes après l'ordre (son de creeper), elle inflige 2 cœurs dans un rayon de 5 blocs et −15 % de vitesse pendant 3 secondes. Aucun bloc cassé.
-* **Déminage** : n'importe quel joueur peut casser une charge ; il gagne 1 Page du Livre.
-
-#### Attentat du Livre
-
-S'il a posé 3 charges à moins de 30 blocs de l'autel avant la 75e minute, elles explosent toutes à l'apparition du Livre : 2 cœurs et Nausée 5 secondes pour tous les joueurs dans la zone, sauf lui.
-
-#### Spécificités
-
-* Il n'est pas affecté par ses propres charges.
+* **Colis piégé** _(menu)_ : transforme un coffre qu'il pose en piège (2 au maximum). Quand un joueur hors Mafia l'ouvre, une explosion inflige 2 cœurs dans un rayon de 4 blocs. Il est prévenu (pseudo de la victime). 1 nouveau colis par épisode.
+* **Détonation** _(menu)_ : fait exploser à distance un de ses colis.
 
 #### Éveil
 
-1. Toucher 3 joueurs avec ses charges → 1 pomme d'or.
-2. Réussir l'Attentat du Livre → **Artificier** : ses charges explosent 5 secondes après l'ordre au lieu de 10.
+* **Objectif** : déclencher 2 colis → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* Pose tes coffres près d'un lieu de passage ou d'un butin tentant : les curieux font le travail à ta place.

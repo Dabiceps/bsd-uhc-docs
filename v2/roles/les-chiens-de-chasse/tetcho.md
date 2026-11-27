@@ -1,23 +1,26 @@
 # Tetchō
 
+{% hint style="info" %}
+**Puissance** : ★★★ Fort · **Style** : Combat simple · **Cœurs** : 12
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LES CHIENS DE CHASSE**
+Il gagne avec **LES CHIENS DE CHASSE**.
 
-### Pouvoir : Rain Dance
+### Objet : Katana _(épée en fer, Tranchant I)_
 
-**Objet : Katana** _(menu)_
+* **Taille en charge** _(menu)_ : 1 seconde de préparation, puis une ruée de 8 blocs. Chaque joueur traversé prend 2 cœurs. Rechargement 3 min.
+* **Parade** _(menu)_ : pendant 1 seconde, il renvoie le coup reçu (1 cœur à l'attaquant, aucun dégât pour lui). Rechargement 2 min.
 
-* **Taille en charge** : il charge pendant 1 seconde (immobile, son de lame tirée), puis fonce en ligne droite sur 8 blocs : chaque joueur traversé prend 2 cœurs. Rechargement 3 minutes.
-* **Parade** : pendant 2 secondes, le prochain coup à l'épée qu'il reçoit est renvoyé à l'attaquant (1 cœur). Rechargement 2 minutes.
+#### Passifs
 
-#### Spécificités
-
-* **Sens de l'orientation douteux** : sa boussole pointe dans une direction au hasard (sans effet sur le jeu, mais bonne chance pour retrouver le centre).
-* **Justice** : quand il tue un joueur visé par un Mandat d'arrêt, il récupère 3 cœurs.
-* Il connaît le pseudo de Jōno et de Fukuchi.
+* **Sens de l'orientation** : sa boussole pointe au hasard. C'est une blague du personnage, sans effet sur le jeu.
 
 #### Éveil
 
-1. Toucher 4 joueurs avec la Taille en charge → 1 pomme d'or.
-2. Tuer une cible de Mandat → **Rain Dance** : deux Tailles en charge d'affilée avant le rechargement.
+* **Objectif** : tuer la cible d'un Mandat d'arrêt (voir Mécaniques), ou 2 joueurs hors Chiens de Chasse → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* La Parade est très courte : déclenche-la quand l'adversaire lève le bras. Enchaîne avec la Taille en charge pour finir un duel.

@@ -2,26 +2,29 @@
 
 ![](../../.gitbook/assets/nathaniel.jpg)
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Combat lent · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA GUILDE**
+Il gagne avec **LA GUILDE**.
 
-### Pouvoir : The Scarlet Letter
+### Objet : Bible _(menu)_
 
-Nathaniel Hawthorne écrit avec son propre sang. Il possède une jauge de **Sang** (0 à 100 %) qui se remplit de 10 % chaque fois qu'il perd 1 cœur.
+* **Lettre écarlate** _(menu, 50 % de Sang)_ : le joueur visé à 15 blocs subit +15 % de dégâts pendant 20 secondes.
+* **Lance de sang** _(menu, 100 % de Sang)_ : lance un projectile qui inflige 2 cœurs. Un signal prévient la cible (voir Mécaniques).
+* **Confession** _(menu, 1 fois par partie)_ : il apprend le camp d'un joueur qu'il a frappé dans les 5 dernières minutes.
 
-**Objet : Bible** _(menu)_
+#### Jauge : Sang
 
-* **Lettre écarlate** _(40 %)_ : un mur de sang de 5 blocs de large apparaît devant lui pendant 6 secondes et bloque les projectiles et les joueurs.
-* **Lance de sang** _(60 %)_ : un projectile de sang vers la cible visée, 2 cœurs, avec une traînée rouge visible.
-* **Confession** _(100 %)_ : il frappe un joueur et apprend son camp ; la cible perd 15 % de vitesse pendant 3 secondes.
-
-#### Spécificités
-
-* **Prêtre** : il ne peut pas frapper le premier ; tant qu'il n'a pas reçu de dégâts dans les 30 dernières secondes, ses coups à l'épée font 50 % de dégâts en moins.
-* Il connaît les pseudos de Francis et de Margaret M.
+* La jauge gagne +5 % par cœur perdu ou infligé.
+* Elle est affichée sous forme de barre de boss.
 
 #### Éveil
 
-1. Réussir une Confession → 1 Page du Livre.
-2. Margaret vivante à la 60e minute → **Pénitence** : la Lettre écarlate coûte 30 % au lieu de 40 %.
+* **Objectif** : lancer 2 Lances de sang → **Récompense** : +1 cœur permanent.
+
+#### Conseil
+
+Il devient plus dangereux à mesure qu'un combat dure. Engage, encaisse, puis termine avec la Lance de sang. Garde la Confession pour un suspect que tu viens de frapper.

@@ -2,23 +2,30 @@
 
 ![](../../.gitbook/assets/hirotsu.jpg)
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Contrôle · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-### Pouvoir : Camélia Tombant
+### Objet : Gants _(cuir, à tenir en main)_
 
-**Objet : Gants blancs** _(menu)_
+* **Camélia tombant** _(en frappant)_ : la cible est projetée à 10 blocs. Elle prend 1 cœur de plus si elle percute un mur. Rechargement 2 min.
 
-* **Camélia tombant** : son prochain coup dans les 5 secondes projette la cible à 12 blocs dans la direction du coup (son de verre brisé), 1 cœur. Si la cible percute un mur, elle prend 1 cœur de plus. Rechargement 2 minutes 30.
-* **Ordre aux Lézards** : une fois par épisode, il envoie ses coordonnées à tous les Lézards Noirs, à Gin et à Tachihara.
+#### Passifs
 
-#### Spécificités
+* **Vieux loup** : immunisé au recul.
 
-* **Chef des Lézards Noirs** : dès l'annonce des rôles, il connaît les pseudos de Gin, de Tachihara et de tous les Lézards Noirs.
-* **Gentleman** : il ne peut pas frapper un joueur qui vient de prendre des dégâts d'un allié dans les 2 secondes (il attend son tour). En échange, il ne prend pas de recul.
+#### Au départ
+
+* Il connaît les Lézards Noirs en jeu, et les Lézards le connaissent.
 
 #### Éveil
 
-1. Projeter 3 joueurs contre un mur → 1 pomme d'or.
-2. Donner 2 Ordres aux Lézards → **Vieux loup** : Camélia tombant peut être chargé deux fois.
+* **Objectif** : projeter 3 joueurs dans un mur → **Récompense** : +1 cœur permanent.
+
+#### Conseil
+
+* Frappe ta cible près d'une falaise ou d'un mur : le Camélia tombant fait alors bien plus mal.

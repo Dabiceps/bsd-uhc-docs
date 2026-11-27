@@ -1,37 +1,70 @@
 # Mode de jeu et équipes
 
-**Bungou Stray Dogs UHC, est, comme son nom l'indique, un mode de jeu de type UHC avec des rôles.**
+**Bungou Stray Dogs UHC est un mode de jeu de type UHC avec des rôles.** Chaque joueur reçoit un personnage de l'anime, son pouvoir et un camp, et doit faire gagner ce camp.
 
-### Six camps s'affrontent :
+### Les camps
 
-* <mark style="color:green;">**L'Agence**</mark> : les détectives armés, qui protègent Yokohama.
-* <mark style="color:red;">**La Mafia Portuaire**</mark> : l'organisation criminelle qui règne sur le port.
-* <mark style="color:blue;">**La Guilde**</mark> : les riches ambitieux venus d'Amérique, prêts à tout pour obtenir le Livre.
-* <mark style="color:orange;">**Les Chiens de Chasse**</mark> : l'unité d'élite de la police militaire _(saisons 4-5)_.
-* <mark style="color:purple;">**La Décomposition des Anges**</mark> : le groupe terroriste de Fyodor, qui grossit en vampirisant ses ennemis _(saisons 4-5)_.
-* **La Section spéciale** : le service gouvernemental qui surveille les utilisateurs de pouvoirs. Elle choisit en cours de partie le camp qu'elle soutient.
+| Camp | Aura | Taille | Spécificité |
+| --- | --- | --- | --- |
+| <mark style="color:green;">**L'Agence**</mark> | 🟢 gentil | ≈ 25 % | Les détectives armés. Le camp le plus riche en infos. |
+| <mark style="color:red;">**La Mafia Portuaire**</mark> | 🔴 méchant | ≈ 25 % | L'organisation criminelle du port. Le camp le plus riche en dégâts. |
+| <mark style="color:blue;">**La Guilde**</mark> | 🔴 méchant | ≈ 15-20 % | Les riches Américains. Contrôle, économie et tanks. |
+| <mark style="color:orange;">**Les Chiens de Chasse**</mark> | 🟢 gentil | 4 ou aucun | L'élite de la police militaire, +2 cœurs chacun _(saisons 4-5)_. |
+| <mark style="color:purple;">**La Décomposition des Anges**</mark> | 🔴 méchant | ≈ 10-12 % | Les terroristes de Fyodor. Ils se connaissent et grossissent avec les vampires _(saisons 4-5)_. |
+| **La Section spéciale** | ⚪ neutre | 2 à 4 | Le gouvernement. Elle choisit à la 60e minute le camp qu'elle soutient. |
+| <mark style="color:yellow;">**Les solos**</mark> | ⚪ neutre | 2 à 4 | Ils gagnent seuls (ou en duo), avec 12 cœurs (10 pour Rokuzo). |
 
-S'y ajoutent les <mark style="color:yellow;">**rôles solos**</mark>, qui gagnent seuls (ou en duo).
+### Conditions de victoire
 
-#### Déroulement d'une partie
+* Un camp gagne quand **tous les joueurs encore en vie lui appartiennent**.
+* Les **vampires** et **Kamui** comptent dans la Décomposition.
+* Après le **Décret** (60e minute), la **Section spéciale** compte dans le camp qu'elle soutient. Avant le Décret, ses membres ne bloquent pas la fin de partie : s'ils sont encore en vie, ils gagnent avec le camp qui l'emporte.
+* **Rokuzo** ne bloque jamais la fin de partie : il gagne s'il est en vie à la fin, quel que soit le gagnant.
+* **Rimbaud et Verlaine** forment un seul camp solo si leur Lien est rempli. Sinon, chaque solo doit être le dernier en vie.
 
-* Épisodes de 20 minutes, PvP à partir de la 20e minute.
-* **20e minute** : annonce des rôles ; chaque joueur reçoit son objet de pouvoir (voir Mécaniques).
-* **30e minute** : premières Pages du Livre sur la carte.
-* **40e minute** : déclenchement possible du Virus Cannibalisme.
-* **À partir de l'épisode 3** : un événement aléatoire par épisode, choisi par les joueurs morts (voir Mécaniques).
-* **60e minute** : la Section spéciale promulgue son décret.
-* **75e minute** : apparition du Livre au centre de la carte.
-* **90e minute** : fermeture du Café Uzumaki.
+### Déroulement d'une partie
 
-#### Principes d'équilibrage
+Épisodes de **20 minutes**.
 
-* **Tout en pourcentages** : aucun effet de potion de combat. Force, Résistance, Faiblesse, Vitesse, Lenteur et Régénération sont des pourcentages gérés par le plugin, avec des plafonds de cumul (voir Mécaniques).
-* **Peu d'effets permanents** : la plupart des bonus sont temporaires ou conditionnels.
-* **Dégâts de pouvoir plafonnés** : 2 cœurs au maximum par coup, toujours annoncés par un son ou des particules pour pouvoir les esquiver.
-* **Contrôles courts** : aucune immobilisation de plus de 3 secondes, aucun enfermement de plus de 40 secondes.
-* **Pas de mort instantanée sans contre-jeu** : toute exécution est visible par la cible et évitable.
-* **Beaucoup d'infos, mais jamais gratuites** : listes de suspects, indices partiels, infos qui demandent de prendre des risques... et des rôles capables de les brouiller.
-* **Chaque rôle a un objectif** : l'Éveil donne à tous les rôles, même les plus discrets, une quête personnelle et une récompense.
+| Moment | Ce qui se passe |
+| --- | --- |
+| **0 min** | Début de la partie, minage libre. PvP désactivé. |
+| **20 min** | **Annonce des rôles** : chaque joueur reçoit son objet de pouvoir. |
+| **30 min** | **PvP activé**. Premières **Pages du Livre** sur la carte. |
+| **40 min** | Premier **événement** (épisode 3). Déblocage des capacités « à partir de 40 min » (Morsure de Bram, Cannibalisme de Fyodor, Accusation d'Ayatsuji, Dead Apple de Shibusawa). |
+| **60 min** | **Décret** de la Section spéciale. Choix de Tachihara et de Gogol. La bordure commence à rétrécir. |
+| **75 min** | **Le Livre** apparaît au centre. |
+| **90 min** | Fermeture du **Café Uzumaki**. |
+| **100 min** | Bordure à 200 × 200. |
+| **120 min** | Bordure finale à 80 × 80. |
+
+### Réglages UHC conseillés
+
+Ces réglages sont modifiables par l'hôte.
+
+* **Régénération naturelle désactivée**. On se soigne avec les pommes d'or, les Têtes dorées et les capacités.
+* **Pommes de Notch** interdites. **Nether** désactivé.
+* **Enchantements maximum** : Protection III, Tranchant III, Puissance III. **Désactivés** : Aura de feu, Flamme, Frappe (Punch).
+* **Potions** : Force et Soin II interdites. Le Poison est limité au niveau I.
+* **Bordure** : 1 500 × 1 500 jusqu'à 40 joueurs, 1 800 × 1 800 à 50 joueurs.
+* **Minerais fondus** (cutclean) et **arbres abattus d'un coup** conseillés, pour accélérer le début de partie.
+
+### Les niveaux de puissance
+
+Chaque rôle affiche un niveau de puissance :
+
+* ★★★ **Fort** : capable de gagner un combat seul. Kit simple, objectif d'Éveil exigeant.
+* ★★☆ **Moyen** : un vrai atout s'il est bien joué au bon moment.
+* ★☆☆ **Discret** : faible au combat, mais il a des infos, de l'utilité ou un gadget amusant, et un **Éveil facile** qui le rend bien plus solide en milieu de partie.
+
+### Principes d'équilibrage
+
+* **Tout en pourcentages** : aucun effet de potion de Force ou de Résistance. Des plafonds de cumul empêchent les combos.
+* **Dégâts de pouvoir plafonnés** à 2 cœurs par coup, toujours annoncés (Signal) quand ils viennent de loin.
+* **Contrôles courts** : aucune immobilisation de plus de 3 s, aucun enfermement de plus de 20 s.
+* **Pas de mort instantanée sans contre-jeu** : la cible est prévenue et peut s'en sortir.
+* **Pas de vol** : aucun rôle ne vole d'arme, d'armure ou d'objet de pouvoir.
+* **Des infos, mais jamais gratuites** : les infos précises sont rares et coûtent un risque.
+* **Aucun rôle ne dépend d'un autre pour fonctionner** : les duos sont des bonus, jamais des conditions.
 
 ![](.gitbook/assets/bgs.jpeg)

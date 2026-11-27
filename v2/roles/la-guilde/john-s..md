@@ -2,27 +2,27 @@
 
 ![](<../../.gitbook/assets/John S.jpg>)
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Soutien / terrain · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA GUILDE**
+Il gagne avec **LA GUILDE**.
 
-### Pouvoir : The Grapes of Wrath
+### Objet : Graine _(menu)_
 
-**Objet : Graine de vigne** _(menu)_
+* **Vignes** _(menu)_ : zone de 4 blocs visée à 12 blocs. Les joueurs dedans sont immobilisés 2 secondes, puis prennent 1 cœur. Rechargement 3 minutes.
+* **Vendanges** _(menu, 1 fois par épisode)_ : il récolte 3 grappes (tranches de pastèque) qui donnent Régénération I pendant 5 secondes.
 
-* **Vignes** : il plante une graine sur un bloc d'herbe ou de terre. Au bout de 2 secondes (pousse visible), des lianes jaillissent dans un rayon de 4 blocs : les joueurs dedans sont immobilisés 2 secondes puis prennent 1 cœur. Rechargement 3 minutes.
-* **Vendanges** : chaque joueur touché par ses Vignes lui donne une grappe (raisin qui soigne 1 cœur). Maximum 4 grappes.
+#### Duo : Fermiers de la Guilde (avec Lovecraft)
 
-#### Spécificités
-
-* Ses Vignes ne poussent pas sur la pierre, le sable ou dans les grottes : il doit choisir son terrain.
-* Il connaît le pseudo de Francis.
-
-#### Duo
-
-* **Les fermiers de la Guilde** (avec Lovecraft) : une fois le Lien rempli, une fois par épisode, ses Vignes peuvent pousser sur n'importe quel bloc et immobilisent 3 secondes au lieu de 2.
+* Les Vignes immobilisent 3 secondes au lieu de 2. Lovecraft gagne 1 grappe par épisode (voir Mécaniques, Liens).
 
 #### Éveil
 
-1. Récolter 4 grappes → 1 pomme d'or.
-2. Remplir le Lien des fermiers → **Grapes of Wrath** : rayon des Vignes 4 → 5 blocs, et elles poussent aussi sur le sable.
+* **Objectif** : donner 3 grappes à des alliés → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+Il se bat peu, mais il rend les combats de ses alliés bien meilleurs : immobilise l'ennemi pendant que tes coéquipiers frappent, puis soigne-les avec les grappes. Donner 3 grappes est un Éveil facile.

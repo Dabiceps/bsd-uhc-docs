@@ -1,23 +1,27 @@
 # Taneda
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Politique · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA SECTION SPÉCIALE**, donc avec le camp qu'il choisit par décret à la 60e minute.
+Il gagne avec **le camp soutenu par le Décret de Taneda** (voir Mécaniques).
 
-### Objet : Sceau officiel
+### Objet : Sceau officiel _(papier)_
 
-Santōka Taneda n'a pas de pouvoir de combat : c'est le chef de la Section spéciale et un rôle à infos.
+* **Décret** _(menu, à la 60e minute)_ : il choisit le camp soutenu par la Section : Agence, Mafia, Guilde ou Chiens de Chasse. Sans choix, c'est le camp qui a le moins de vivants. Toute la Section gagne avec ce camp.
+* **Archives** _(menu, 1 fois par épisode)_ : il choisit deux joueurs et apprend s'ils sont du même camp.
+* **Cessez-le-feu** _(menu, 1 fois par partie)_ : le PvP est désactivé dans un rayon de 40 blocs pendant 30 secondes.
 
-* **Décret** _(menu, à la 60e minute)_ : il choisit le camp que la Section soutient (Agence, Mafia, Guilde ou Chiens). Sans choix au bout de 5 minutes, le décret revient à Ango.
-* **Archives** _(menu)_ : au début de chaque épisode, il apprend qui sont deux joueurs d'un même camp (deux pseudos, sans le camp), au hasard.
-* **Surveillance** : il est le chef de mission de la Section et reçoit son Dossier. Ses missions sont des ordres de surveillance : rester 3 minutes cumulées à moins de 30 blocs d'un pseudo donné, sans le frapper.
-* **Ordre de cessez-le-feu** _(menu, une fois par partie)_ : pendant 60 secondes, le PvP est désactivé dans un rayon de 40 blocs autour de lui (annonce à tous les joueurs de la zone).
+#### Au départ
 
-#### Spécificités
-
-* **Haut fonctionnaire** : il a 12 cœurs. Il connaît les pseudos d'Ango, d'Ayatsuji et de Tsujimura.
+* Il connaît tous les membres de la Section.
 
 #### Éveil
 
-1. Réussir 2 Surveillances → 1 Page du Livre.
-2. Publier le Décret en faveur d'un camp qui a encore au moins 4 joueurs vivants → **Autorité de l'État** : le camp soutenu reçoit les pseudos de tous les membres vivants de la Section.
+* **Objectif** : utiliser 3 Archives → **Récompense** : +1 cœur permanent.
+
+#### Conseil
+
+Ton vrai pouvoir est le Décret : tout le monde cherche à te séduire. Utilise les Archives pour savoir quel camp mérite ta confiance, et reste en vie jusqu'à la 60e minute.

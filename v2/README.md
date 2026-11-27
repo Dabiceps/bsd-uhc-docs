@@ -13,13 +13,14 @@ description: >-
 _Ce document contient des spoils des saisons 1 à 5 de l'anime._
 
 {% hint style="success" %}
-**Version 3** : refonte complète du mode de jeu, pensée pour des parties de **30 à 50 joueurs** :
+**Version 3.1 : refonte d'équilibrage**, pensée pour des parties de **20 à 50 joueurs** :
 
-* des **objets de pouvoir** à menus plutôt que des commandes,
-* beaucoup plus de **rôles à infos** (et de rôles qui les brouillent),
-* très peu d'**effets permanents**,
-* des **mécaniques originales** : jauges, duos, missions de camp, le Livre...
-* un nouveau camp, la **Section spéciale**, et de nombreux nouveaux rôles.
+* tous les rôles refaits sur un **même modèle** : un objet, 2 à 3 capacités, un Éveil ;
+* trois **niveaux de puissance** affichés (★★★ Fort, ★★☆ Moyen, ★☆☆ Discret), et des rôles discrets qui restent amusants ;
+* **aucun rôle ne dépend d'un autre** pour fonctionner, et les exceptions sont regroupées dans Mécaniques ;
+* des infos **plus rares et plus chères**, pas de vol d'objets ni de mort sans contre-jeu ;
+* des **conditions de victoire** claires, de nouveaux **événements** et des **missions de camp** détaillées ;
+* tout est faisable en **Java 1.8.9**.
 
 L'ancienne version (saisons 1 à 3) reste disponible en **archive** via le sélecteur de version.
 {% endhint %}

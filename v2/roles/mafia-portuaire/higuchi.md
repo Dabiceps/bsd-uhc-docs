@@ -2,26 +2,31 @@
 
 ![](../../.gitbook/assets/higuchi.jpg)
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Soutien · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Elle gagne avec **LA MAFIA PORTUAIRE**
+Elle gagne avec **LA MAFIA PORTUAIRE**.
 
-### Pouvoir : aucun (agent de liaison)
+### Objet : Radio _(comparateur)_
 
-Ichiyō Higuchi n'a pas de pouvoir, mais elle coordonne les opérations de la Mafia : c'est un rôle à infos.
+* **Rafale** _(menu)_ : 5 flèches en éventail (½ cœur chacune). Rechargement 2 min.
+* **Radio** _(menu, 1 fois par épisode)_ : la position exacte d'Akutagawa. S'il est absent ou mort, celle d'un mafieux au hasard.
 
-**Objet : Radio** _(menu)_
+#### Passifs
 
-* **Position du sempai** : elle voit en permanence les coordonnées d'Akutagawa dans son scoreboard.
-* **Rapport de patrouille** : au début de chaque épisode, elle apprend le camp d'un joueur au hasard situé à moins de 50 blocs d'elle (s'il n'y a personne, elle reçoit le rapport dès que quelqu'un entre dans ce rayon).
-* **Appel aux Lézards** : une fois par partie, elle envoie ses coordonnées à tous les membres de la Mafia qu'elle connaît.
-* **Interposition** _(une fois par épisode)_ : quand Akutagawa passe sous 4 cœurs à moins de 30 blocs d'elle, elle peut se téléporter entre lui et son agresseur le plus proche, et prend 30 % de dégâts en moins pendant 5 secondes.
+* **Dévouée** : +20 % de dégâts quand un mafieux qu'elle connaît est à moins de 15 blocs et sous 5 cœurs.
 
-#### Spécificités
+#### Au départ
 
-* **Vengeance** : si Akutagawa meurt, elle reçoit le pseudo de son tueur et lui inflige +20 % de dégâts jusqu'à la fin de la partie.
+* Elle connaît Akutagawa (s'il est en jeu). S'il meurt, elle apprend le pseudo de son tueur.
 
 #### Éveil
 
-1. S'interposer une fois → 1 pomme d'or.
-2. Akutagawa survit 10 minutes après une interposition → **Enfin reconnue** : Akutagawa reçoit son pseudo, et elle gagne 1 cœur permanent.
+* **Objectif** : sauver un mafieux (il est sous 5 cœurs et survit 30 s grâce à sa présence à moins de 15 blocs) → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* Colle-toi à un allié en difficulté : ta Rafale couvre sa fuite, et l'Éveil arrive vite.

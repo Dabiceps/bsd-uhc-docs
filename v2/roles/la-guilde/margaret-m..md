@@ -2,25 +2,27 @@
 
 ![](<../../.gitbook/assets/margaret M.jpg>)
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Mobilité / contrôle · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Elle gagne avec **LA GUILDE**
+Elle gagne avec **LA GUILDE**.
 
-### Pouvoir : Gone with the Wind
+### Objet : Éventail _(plume)_
 
-**Objet : Éventail** _(menu)_
+* **Bourrasque** _(menu)_ : repousse de 6 blocs les joueurs placés devant elle (cône de 5 blocs). Rechargement 90 secondes.
+* **Vent porteur** _(menu)_ : elle et les alliés à moins de 5 blocs gagnent +30 % de vitesse pendant 8 secondes. Rechargement 4 minutes.
 
-* **Bourrasque** : un cône de vent (8 blocs devant elle) repousse tous les joueurs de 6 blocs et éteint les flèches en vol. Pas de dégâts. Rechargement 90 secondes.
-* **Tourbillon** : elle crée une colonne de vent à l'endroit visé (15 blocs) pendant 5 secondes : les joueurs qui y entrent sont soulevés de 4 blocs. Rechargement 4 minutes.
-* **Vent porteur** : elle et les alliés à moins de 6 blocs gagnent +30 % de vitesse pendant 6 secondes. Rechargement 5 minutes.
+#### Passifs
 
-#### Spécificités
-
-* **Fierté de la famille Mitchell** : quand elle tue un joueur, elle récupère 2 cœurs.
-* **Robe de bal** : tant qu'elle porte un plastron enchanté, elle ne prend pas de recul des flèches.
-* Elle connaît le pseudo de Francis.
+* **Fierté des Mitchell** : chaque kill lui donne Absorption (2 cœurs).
 
 #### Éveil
 
-1. Repousser 5 joueurs avec la Bourrasque → 1 Page du Livre.
-2. Tuer un joueur dans les 5 secondes après l'avoir repoussé → **Autant en emporte le vent** : le Tourbillon renvoie les projectiles qui le traversent.
+* **Objectif** : réaliser 2 kills → **Récompense** : +1 cœur permanent.
+
+#### Conseil
+
+La Bourrasque sert autant à fuir qu'à attaquer : repousse un ennemi loin de ton allié en difficulté, puis lance le Vent porteur pour repartir ensemble.

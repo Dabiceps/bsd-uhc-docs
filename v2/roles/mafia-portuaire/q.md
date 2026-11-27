@@ -1,22 +1,26 @@
 # Q
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Malédiction / défense · **Cœurs** : 8
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-### Pouvoir : Dogra Magra
+### Objet : Poupée _(tête de zombie ou poupée renommée)_
 
-Kyūsaku Yumeno, dit Q, maudit quiconque le blesse.
+* **Poupée** _(menu)_ : tous les joueurs Marqués à moins de 30 blocs reçoivent Cécité 3 s, Nausée 5 s et 1 cœur de dégâts (signal, voir Mécaniques). Rechargement 5 min.
 
-* **Marque** : tout joueur qui inflige des dégâts à Q est marqué pendant 10 minutes (Q voit la liste des marqués dans son menu ; les marqués ne le savent pas).
-* **Poupée** _(menu)_ : Q déclenche la malédiction sur tous les marqués à moins de 30 blocs : Cécité et Nausée pendant 8 secondes et 1 cœur de dégâts. Les marques sont ensuite effacées. Rechargement 6 minutes.
+#### Passifs
 
-#### Spécificités
-
-* **Fragile** : Q a 8 cœurs et ne peut pas porter de plastron en diamant.
-* Il ne connaît personne au début. Quand il meurt, tous les joueurs encore marqués subissent la malédiction une dernière fois.
+* **Dogra Magra** : tout joueur qui blesse Q est Marqué pendant 5 min.
+* **Malédiction finale** : à sa mort, tous les Marqués prennent 2 cœurs et Nausée 8 s.
 
 #### Éveil
 
-1. Marquer 5 joueurs → 1 Page du Livre.
-2. Maudire 3 joueurs d'un coup → **Dogra Magra** : les maudits ne voient plus aucun pseudo pendant 15 secondes.
+* **Objectif** : déclencher la Poupée sur 3 Marqués en même temps → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* Avec 8 cœurs, Q est fragile : laisse-toi frapper par plusieurs adversaires, puis déclenche la Poupée pour tous les punir d'un coup.

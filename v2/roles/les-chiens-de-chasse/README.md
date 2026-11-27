@@ -1,15 +1,25 @@
 ---
-description: >-
-  L'unité d'élite de la police militaire, chargée de traquer les utilisateurs de
-  pouvoirs dangereux.
+description: L'unité d'élite de la police militaire, chargée de traquer les utilisateurs de pouvoirs dangereux.
 ---
 
 # Les Chiens de Chasse
 
-{% hint style="success" %}
-**Corps renforcé** : les membres des <mark style="color:orange;">**Chiens de Chasse**</mark> ont subi une opération chirurgicale qui décuple leurs capacités. Ils commencent tous la partie avec **2 cœurs permanents supplémentaires**.
+{% hint style="warning" %}
+**Victoire** : les <mark style="color:orange;">**Chiens de Chasse**</mark> gagnent quand tous les survivants sont des Chiens de Chasse ou leurs alliés.
 {% endhint %}
 
-{% hint style="warning" %}
-Leur capitaine, <mark style="color:orange;">**Fukuchi**</mark>, cache un lourd secret...
-{% endhint %}
+### Règles du camp
+
+* **Chef** : Fukuchi. Il reçoit le Dossier de mission des Chiens (voir Mécaniques).
+* **Corps renforcé** : +2 cœurs permanents pour tous les Chiens (12 cœurs).
+* 4 joueurs ou aucun : le camp est toujours complet, ou absent de la partie.
+* Leur capitaine cache un lourd secret : voir la page de [Fukuchi](fukuchi.md).
+
+### Rôles
+
+| Rôle | Puissance | Style |
+| --- | --- | --- |
+| [Fukuchi](fukuchi.md) | ★★★ | Combat temporel |
+| [Tetchō](tetcho.md) | ★★★ | Combat simple |
+| [Teruko](teruko.md) | ★★☆ | Malus / soutien |
+| [Jōno](jono.md) | ★★☆ | Info / assassin |

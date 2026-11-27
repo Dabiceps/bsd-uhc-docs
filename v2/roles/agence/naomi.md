@@ -4,28 +4,35 @@ Elle est la sœur de Tanizaki.
 
 ![](https://content.gitbook.com/content/yA8FuexRg3FrvNRqwjIE/blobs/Ac683Qs0XlAAoODkiT1Q/naomi.jpg)
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Soutien / coordination · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Elle gagne avec **L'AGENCE**
+Elle gagne avec **L'AGENCE**.
 
-### Objet : Agenda de l'Agence
+### Objet : Agenda _(livre et plume)_
 
-Naomi n'a pas de pouvoir, mais c'est elle qui tient les dossiers de l'Agence.
+* **Ravitaillement** _(menu, 1 fois par épisode)_ : elle donne 1 pomme d'or à un membre de l'Agence qu'elle connaît (elle apparaît dans son inventaire).
 
-* **Fiches du personnel** _(menu)_ : au début de chaque épisode, elle reçoit le pseudo d'un membre de l'Agence au hasard qu'elle ne connaît pas encore.
-* **Ravitaillement** _(menu)_ : une fois par épisode, elle envoie une pomme d'or de son inventaire à un membre de l'Agence qu'elle connaît, où qu'il soit.
-* **« Onii-sama ! »** _(menu, une fois par épisode)_ : une fois Tanizaki connu, elle se téléporte à côté de lui (2 secondes d'incantation, annulée si elle est frappée).
-* **Dossier confidentiel** : son Journal affiche les 3 derniers joueurs qui ont frappé un membre de l'Agence qu'elle connaît.
+#### Passifs
 
-#### Spécificités
+* **Fiche du personnel** : au début de chaque épisode, elle apprend le pseudo d'un membre de l'Agence qu'elle ne connaît pas encore.
+* **Vengeance** : si Tanizaki meurt, elle apprend le pseudo de son tueur et gagne +15 % de dégâts permanents.
 
-* Dès l'annonce des rôles, elle connaît le pseudo de son frère Tanizaki, et elle est invisible avec lui dans sa Neige légère.
+#### Au départ
 
-#### Duo
+* Elle connaît Tanizaki (s'il est en jeu).
 
-* **La fratrie Tanizaki** (avec Tanizaki) : une fois le Lien rempli, tant qu'ils sont à moins de 10 blocs l'un de l'autre, elle prend 15 % de dégâts en moins. Si Tanizaki meurt, elle reçoit ses trois derniers agresseurs dans son Journal.
+#### Duo : Fratrie Tanizaki (avec Tanizaki)
+
+* Pouvoir à 100 % : elle devient invisible en même temps que Tanizaki lors de sa **Neige légère**. Voir Liens dans Mécaniques.
 
 #### Éveil
 
-1. Envoyer 2 pommes d'or par Ravitaillement → 1 Page du Livre.
-2. Connaître 5 membres de l'Agence → **Secrétaire en chef** : une fois par partie, elle envoie à tous les membres qu'elle connaît la liste complète de ceux qu'elle connaît.
+* **Objectif** : connaître 4 membres de l'Agence → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* Tu es la mémoire de l'Agence : chaque pseudo que tu apprends rend ton camp plus solide. Fais circuler les pommes d'or au bon moment.

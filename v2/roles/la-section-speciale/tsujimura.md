@@ -1,25 +1,26 @@
 # Tsujimura
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Garde du corps · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Elle gagne avec **LA SECTION SPÉCIALE**.
+Elle gagne avec **le camp soutenu par le Décret de Taneda** (voir Mécaniques).
 
-### Pouvoir : Ombre de mouton
+### Objet : Montre _(horloge)_
 
-Mizuki Tsujimura est chargée de surveiller (et protéger) Ayatsuji.
+* **Rejoindre** _(menu, 1 fois par épisode)_ : elle se téléporte vers Ayatsuji après 3 secondes d'immobilité. S'il est mort ou absent, elle se téléporte vers Taneda.
 
-**Objet : Montre de surveillance** _(menu)_
+#### Passifs
 
-* **Rejoindre** : une fois par épisode, elle se téléporte à côté d'Ayatsuji (2 secondes d'incantation visibles, annulées si elle prend des dégâts).
-* **Ombre protectrice** : une fois par partie, quand Ayatsuji devrait recevoir un coup mortel, c'est elle qui le reçoit à sa place si elle est à moins de 30 blocs.
-* **Ombre de mouton** : une fois par épisode, son ombre se détache et marche 10 secondes dans la direction choisie : les joueurs à moins de 2 blocs de l'ombre perdent 20 % de vitesse pendant 2 secondes.
-* **Rapport** : elle est prévenue de chaque fausse accusation d'Ayatsuji et apprend le pseudo du joueur faussement accusé.
-
-#### Spécificités
-
-* Dès l'annonce des rôles, elle connaît les pseudos d'Ayatsuji, de Taneda et d'Ango.
+* **Ombre de mouton** _(1 fois par épisode)_ : quand un joueur la frappe alors qu'elle a 4 cœurs ou moins, son ombre le frappe (2 cœurs et Lenteur I pendant 3 secondes).
+* **Héritage** : si Ayatsuji meurt, elle hérite d'une Accusation.
 
 #### Éveil
 
-1. Rejoindre Ayatsuji 2 fois → 1 pomme d'or.
-2. Utiliser l'Ombre protectrice et survivre → **Agente confirmée** : Ayatsuji peut accuser toutes les 20 minutes au lieu de 25.
+* **Objectif** : rester 10 minutes cumulées à moins de 20 blocs d'Ayatsuji ou de Taneda → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+Colle-toi à ton patron : tu y gagnes ton Éveil et une protection. Si Ayatsuji tombe, tu portes sa Pipe : l'Accusation devient ton arme.

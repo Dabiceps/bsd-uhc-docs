@@ -2,30 +2,36 @@
 
 ![](../../.gitbook/assets/akutagawa.jpg)
 
+{% hint style="info" %}
+**Puissance** : ★★★ Fort · **Style** : Combat / glass-cannon · **Cœurs** : 8
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA MAFIA PORTUAIRE**
+Il gagne avec **LA MAFIA PORTUAIRE**.
 
-### Pouvoir : Rashōmon
+### Objet : Manteau _(laine noire, à tenir en main)_
 
-**Objet : Manteau noir** _(menu)_. Chaque technique consomme de la jauge Rashōmon (100 %, +10 % toutes les 30 secondes).
+* **Crocs** _(menu, coûte 30 % de jauge)_ : le joueur visé à 12 blocs est tiré de 6 blocs vers lui et prend 1 cœur (signal, voir Mécaniques).
+* **Dévoreur d'espace** _(menu, coûte 60 % de jauge)_ : 2 s sans subir aucun dégât.
 
-* **Crocs** _(40 %)_ : une mâchoire noire jaillit vers la cible visée (12 blocs) et la tire vers lui, 1,5 cœur.
-* **Dévoreur d'espace** _(60 %)_ : pendant 3 secondes, il ne peut plus être touché par les coups ni les flèches venant de face (bruit de déchirure audible). Il ne peut pas attaquer pendant ce temps.
-* **Lames du Manteau** _(30 %)_ : sa prochaine attaque à l'épée dans les 5 secondes touche jusqu'à 4 blocs de distance.
+#### Jauge : Rashōmon
 
-#### Spécificités
+* La jauge gagne 10 % toutes les 30 s, et 5 % par coup donné.
 
-* **Maladif** : il a 8 cœurs au lieu de 10.
-* Il connaît le pseudo d'Ogai. Quand il tue un membre de l'Agence, il reçoit le pseudo de Dazai (il cherche sa reconnaissance).
+#### Passifs
 
-#### Duos
+* **Rashōmon** : +15 % de dégâts permanents.
 
-* **Shin Soukoku** (avec Atsuchi) : voir le rôle d'Atsuchi.
-* **Les Akutagawa** (avec Gin) : une fois le Lien rempli, une fois par épisode, Gin peut se téléporter derrière lui (menu de Gin), et sa jauge Rashōmon remonte à 100 %.
+#### Duo : Shin Soukoku (avec Atsuchi)
+
+* Une fois le Lien rempli, ils peuvent signer une trêve (menu, les deux doivent accepter) : +15 % de dégâts à moins de 15 blocs l'un de l'autre, et ils ne peuvent plus se blesser. La trêve prend fin à la 100e minute.
+* Voir Liens dans Mécaniques.
 
 #### Éveil
 
-1. Toucher Atsuchi 5 fois **ou** Lien Shin Soukoku à 50 % → 1 pomme d'or.
-2. Rester 2 minutes cumulées à moins de 15 blocs de Dazai → **Murasame** : une fois par partie, la jauge Rashōmon est à 100 % et ne se vide pas pendant 10 secondes.
+* **Objectif** : tuer un membre de l'Agence → **Récompense** : la jauge se remplit 50 % plus vite.
 
+#### Conseil
+
+* Avec 8 cœurs seulement, ouvre le combat avec les Crocs et garde le Dévoreur d'espace pour encaisser le premier gros coup.

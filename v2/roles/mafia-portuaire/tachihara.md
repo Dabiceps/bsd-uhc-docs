@@ -1,32 +1,26 @@
 # Tachihara
 
-Membre de la Mafia Portuaire... et agent infiltré des Chiens de Chasse.
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Agent double · **Cœurs** : 10
+{% endhint %}
 
 ### Comment gagner ?
 
-Il commence avec **LA MAFIA PORTUAIRE**, mais c'est un agent double des **CHIENS DE CHASSE** : il choisit son camp à la 60e minute.
+Il gagne avec **LA MAFIA PORTUAIRE**, ou avec **LES CHIENS DE CHASSE** s'il choisit de les rejoindre (voir Agent double).
 
-### Pouvoir : Midwinter Metal
+### Objet : Plaque _(lingot de fer)_
 
-**Objet : Plaque militaire** _(menu)_
+* **Aimant** _(menu)_ : les joueurs en armure de fer ou de diamant à moins de 8 blocs sont attirés de 4 blocs vers lui et ont Lenteur I pendant 2 s. Rechargement 3 min.
+* **Pluie de ferraille** _(menu)_ : zone de 4 blocs visée à 15 blocs : 1,5 cœur (signal, voir Mécaniques). Rechargement 4 min.
 
-* **Désarmement** : la cible visée (10 blocs) lâche au sol l'arme qu'elle tient en main si elle est en fer ou en diamant. Rechargement 5 minutes.
-* **Pluie de ferraille** : il arrache le métal autour de lui ; les joueurs à moins de 5 blocs portant au moins une pièce d'armure en fer prennent 1 cœur et −15 % de vitesse pendant 3 secondes. Rechargement 4 minutes.
+#### Passifs
 
-#### Allégeance
-
-À la 60e minute, la Plaque militaire ouvre un menu de choix :
-
-* **Mafia** : il reste dans la Mafia et reçoit le pseudo d'Ogai.
-* **Chiens de Chasse** : il rejoint les Chiens, reçoit le pseudo de Fukuchi et les 2 cœurs du Corps renforcé ; Hirotsu est prévenu qu'un traître a quitté les Lézards.
-
-Sans choix au bout de 5 minutes, il reste dans la Mafia.
-
-#### Spécificités
-
-* Il connaît le pseudo d'Hirotsu.
+* **Agent double** : si les Chiens de Chasse sont en jeu, il connaît Fukuchi dès le début. À la 60e minute, il choisit (menu) de rester dans la Mafia ou de rejoindre les Chiens. Sans les Chiens, il reste mafieux et gagne +2 cœurs permanents à la 60e minute.
 
 #### Éveil
 
-1. Désarmer 2 joueurs → 1 Page du Livre.
-2. Choisir son camp à la 60e minute → **Midwinter Metal** : la Pluie de ferraille touche aussi les joueurs en armure de diamant.
+* **Objectif** : toucher 5 joueurs avec ses capacités → **Récompense** : rechargements −25 %.
+
+#### Conseil
+
+* L'Aimant est idéal contre les joueurs en armure lourde : enchaîne-le avec la Pluie de ferraille.

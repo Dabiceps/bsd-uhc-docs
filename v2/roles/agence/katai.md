@@ -1,26 +1,26 @@
 # Katai
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Info technologique · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **L'AGENCE**
+Il gagne avec **L'AGENCE**.
 
-### Pouvoir : Futon
+### Objet : Ordinateur portable _(carte vierge)_
 
-Katai Tayama est un hacker qui ne quitte jamais son futon.
+* **Piratage** _(menu, 2 fois par partie)_ : il reste immobile et accroupi pendant 20 secondes à moins de 30 blocs de la cible (particules visibles, interrompu s'il est frappé). Il apprend alors son rôle exact.
+* **Caméras** _(menu, 1 fois par épisode)_ : il obtient la position, à 50 blocs près, d'un joueur dont il connaît le pseudo.
 
-**Objet : Futon** _(clic droit pour poser le lit, clic droit dessus pour s'y coucher, même en journée)_
+#### Passifs
 
-* **Piratage** _(menu, couché dans le futon)_ : il choisit un pseudo, puis doit rester couché 60 secondes (barre de progression). À la fin, il apprend le rôle exact de la cible. S'il subit des dégâts ou se lève, le piratage est annulé. Une fois par épisode.
-* **Caméras** _(menu)_ : une fois par épisode, il obtient les coordonnées approximatives (à 50 blocs près) d'un joueur qu'il a déjà piraté.
-
-Le futon est visible par tous et peut être cassé : il revient dans l'inventaire de Katai au bout de 5 minutes.
-
-#### Spécificités
-
-* **Casanier** : quand il s'éloigne de plus de 100 blocs de l'endroit où il a posé son futon, il inflige 15 % de dégâts en moins.
-* Il connaît le pseudo de son vieil ami Kunikida. Si Kunikida meurt, Katai reçoit gratuitement le rôle de son tueur.
+* **Hikikomori** : il subit −15 % de dégâts quand il n'est pas à ciel ouvert (sous un toit ou sous terre).
 
 #### Éveil
 
-1. Pirater 2 joueurs → 1 Page du Livre.
-2. Kunikida vivant à la 60e minute → **Réseau** : Caméras sur deux cibles par épisode.
+* **Objectif** : passer 10 minutes cumulées sous terre (y < 40) → **Récompense** : +1 **Piratage**.
+
+#### Conseil
+
+* Choisis bien ta cachette : les particules du **Piratage** se voient de loin.

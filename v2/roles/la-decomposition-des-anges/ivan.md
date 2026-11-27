@@ -1,25 +1,26 @@
 # Ivan
 
+{% hint style="info" %}
+**Puissance** : ★☆☆ Discret · **Style** : Défense · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LA DÉCOMPOSITION DES ANGES**
+Il gagne avec **LA DÉCOMPOSITION DES ANGES**.
 
-### Pouvoir : Le Royaume du roi des Neiges
+### Objet : Pierre _(pierre lisse)_
 
-Ivan Goncharov, le serviteur dévoué de Fyodor, commande à la roche.
+* **Muraille** _(menu)_ : un mur de pierre de 5 × 3 blocs devant lui pendant 15 secondes. Rechargement 2 min.
+* **Pics de roche** _(menu)_ : zone de 2 blocs visée à 10 blocs : 1 cœur (signal). Rechargement 3 min.
 
-**Objet : Pierre** _(menu)_
+#### Passifs
 
-* **Muraille** : un mur de pierre de 5 × 3 blocs surgit devant lui (il disparaît au bout de 15 secondes). Rechargement 2 minutes.
-* **Pics de roche** : il désigne un point à moins de 10 blocs. Des fissures apparaissent au sol, puis 1 seconde plus tard des pics jaillissent (rayon 2 blocs) : 1,5 cœur et projection vers le haut. Rechargement 3 minutes.
-
-#### Spécificités
-
-* **Dévoué** : à moins de 10 blocs de Fyodor, il prend 20 % de dégâts en moins. Il connaît le pseudo de Fyodor.
-* **Insensible à la douleur** : il est immunisé contre la Nausée et contre toutes les réductions de vitesse.
-* Si Fyodor meurt, Ivan reçoit le pseudo de son tueur et perd son bonus de dégâts réduits.
+* **Dévoué** : −15 % de dégâts subis à moins de 15 blocs de Fyodor. Si Fyodor est mort ou absent, +15 % de dégâts infligés à la place.
 
 #### Éveil
 
-1. Bloquer 5 projectiles avec la Muraille → 1 Page du Livre.
-2. Rester 5 minutes cumulées près de Fyodor → **Château du roi des neiges** : la Muraille peut former un couloir (deux murs parallèles).
+* **Objectif** : poser 5 Murailles → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+* Ivan ne brille pas en duel, mais ses murs coupent une poursuite ou protègent un allié en retraite. L'Éveil est facile : pose tes Murailles sans hésiter.

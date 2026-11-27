@@ -2,33 +2,35 @@
 
 <figure><img src="https://images.gitbook.com/__img/dpr=2,width=760,onerror=redirect,format=auto,signature=1357358274/https%3A%2F%2Fcontent.gitbook.com%2Fcontent%2FyA8FuexRg3FrvNRqwjIE%2Fblobs%2Fsfku0hCESDd4KKVChlzU%2Fkunikida.jpeg" alt=""><figcaption></figcaption></figure>
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Polyvalent · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **L'AGENCE** ou en duo avec **L'APÔTRE BLEU**
+Il gagne avec **L'AGENCE**.
 
-### Objet : Carnet Idéal
+### Objet : Carnet _(livre)_
 
-**Le Poète solitaire** _(menu)_ : Kunikida arrache des pages de son carnet pour matérialiser un objet pas plus grand que le carnet. Il commence avec 8 pages :
+Il arrache une Feuille de son Carnet _(menu)_ pour matérialiser un gadget :
 
-* **Grenade flash** _(2 pages)_ : Cécité 4 secondes pour tous les joueurs à moins de 6 blocs (sauf lui).
-* **Pistolet à câble** _(2 pages)_ : un grappin qui le tire vers le bloc visé (25 blocs max).
-* **Fil de fer** _(1 page)_ : un piège au sol qui immobilise 2 secondes le premier joueur qui passe dessus.
-* **Menottes** _(3 pages)_ : le prochain joueur frappé ne peut plus utiliser son objet de pouvoir pendant 30 secondes.
-* **Derringer** _(2 pages)_ : un tir en ligne droite, 2 cœurs, annoncé 1 seconde avant (son et particules).
+* **Grenade flash** _(1 Feuille)_ : Cécité 2 secondes dans un rayon de 4 blocs autour du point d'impact.
+* **Grappin** _(1 Feuille)_ : il est tiré vers le bloc visé, à 20 blocs maximum.
+* **Fil de fer** _(1 Feuille)_ : le joueur visé à 10 blocs maximum a Lenteur II pendant 3 secondes.
+* **Derringer** _(2 Feuilles)_ : le joueur visé à 15 blocs maximum perd 1,5 cœur (signal).
 
-#### Le Planning
+#### Ressource : Feuilles
 
-Kunikida vit selon son planning. Au début de chaque épisode, son carnet lui propose trois objectifs (être à un endroit précis, rester près d'un allié, infliger des dégâts à un joueur précis...). Il en choisit un ; s'il le réussit avant la fin de l'épisode, il gagne 3 pages.
+* Il commence avec 4 Feuilles, en gagne 1 toutes les 4 minutes, et en porte 6 au maximum.
 
-#### Spécificités
+#### Passifs
 
-* **Idéaliste** : si un joueur meurt à moins de 15 blocs de lui, il est bouleversé et ses pages coûtent 1 de plus pendant 2 minutes.
-
-#### Choix du camp
-
-Au début de la partie, l'Apôtre bleu peut lui proposer un pacte (voir son rôle). S'il accepte, il gagne 4 pages.
+* **Idéaliste / Planning** : au début de chaque épisode, il reçoit un objectif simple tiré au sort (frapper 3 joueurs différents, marcher 500 blocs, rester 5 minutes près d'un allié, ne pas subir de dégâts de chute...). S'il le réussit, il gagne +2 Feuilles.
 
 #### Éveil
 
-1. Réussir 2 Plannings → +2 pages.
-2. Réussir 4 Plannings → **L'idéal atteint** : les pages coûtent 1 de moins (minimum 1), et Idéaliste ne s'applique plus.
+* **Objectif** : réussir 3 Plannings → **Récompense** : maximum de Feuilles porté de 6 à 8, et +1 Feuille toutes les 3 minutes.
+
+#### Conseil
+
+* Garde toujours 1 Feuille pour le **Grappin** : c'est ton meilleur moyen de fuir.

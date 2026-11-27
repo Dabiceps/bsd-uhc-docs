@@ -1,25 +1,27 @@
 # Jōno
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Info / assassin · **Cœurs** : 12
+{% endhint %}
+
 ### Comment gagner ?
 
-Il gagne avec **LES CHIENS DE CHASSE**
+Il gagne avec **LES CHIENS DE CHASSE**.
 
-### Pouvoir : Priceless Tears
+### Objet : Bandeau _(laine noire)_
 
-Saigiku Jōno est aveugle, mais il entend tout : un rôle à infos.
+* **Battements** _(menu)_ : pendant 30 secondes, sa boussole pointe vers le joueur le plus proche à moins de 60 blocs, et il entend le nombre de ses battements de cœur. Rechargement 3 min.
+* **Mensonge** _(menu, 3 fois par partie)_ : il apprend le camp d'un joueur à moins de 20 blocs.
+* **Ombre** _(menu)_ : il devient invisible, armure comprise, pendant 5 secondes. Rechargement 4 min.
 
-**Objet : Écoute** _(menu)_
+#### Passifs
 
-* **Battements de cœur** : il active une boussole auditive pendant 30 secondes qui indique le nombre de joueurs à moins de 60 blocs et la direction du plus proche. Rechargement 3 minutes.
-* **Mensonge** : il choisit un joueur à moins de 20 blocs et apprend son camp en écoutant son cœur. 3 utilisations par partie.
-* **Ombre** : il se fond dans l'ombre pendant 5 secondes (invisibilité, armure comprise). Rechargement 6 minutes.
-
-#### Spécificités
-
-* **Aveugle** : il ne voit pas les pseudos au-dessus des têtes. Il est en revanche immunisé contre la Cécité.
-* Il connaît le pseudo de Tetchō, son partenaire, et de Teruko.
+* **Aveugle** : il ne voit pas les pseudos au-dessus des têtes.
 
 #### Éveil
 
-1. Utiliser 2 Mensonges → 1 pomme d'or.
-2. Tetchō vivant à la 60e minute → **Priceless Tears** : il reçoit la direction de chaque combat qui a lieu à moins de 100 blocs.
+* **Objectif** : utiliser 3 Mensonges → **Récompense** : 2 Mensonges de plus.
+
+#### Conseil
+
+* Sans pseudos, repère tes cibles avec Battements, puis confirme leur camp avec un Mensonge avant de frapper. Ombre sert à approcher ou à fuir.

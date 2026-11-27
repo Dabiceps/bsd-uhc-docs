@@ -1,25 +1,26 @@
 # Louisa
 
+{% hint style="info" %}
+**Puissance** : ★★☆ Moyen · **Style** : Info / soutien · **Cœurs** : 10
+{% endhint %}
+
 ### Comment gagner ?
 
-Elle gagne avec **LA GUILDE**
+Elle gagne avec **LA GUILDE**.
 
-### Pouvoir : Little Women
+### Objet : Plan de bataille _(carte)_
 
-Louisa May Alcott est la stratège de la Guilde : un rôle à infos.
+* **Pion** _(menu, 1 fois par épisode)_ : sa boussole pointe pendant 5 minutes vers un joueur visible qu'elle choisit.
+* **Analyse** _(menu)_ : elle apprend combien de joueurs de chaque camp se trouvent à moins de 100 blocs. Rechargement 10 minutes.
 
-**Objet : Plan de bataille** _(menu)_
+#### Passifs
 
-* **Pion** : au début de chaque épisode, elle place un pion sur un joueur (choisi dans la liste). Pendant tout l'épisode, elle voit sa direction et sa distance (boussole dédiée).
-* **Analyse** : si elle reste immobile 30 secondes, elle apprend combien de joueurs de chaque camp se trouvent à moins de 100 blocs d'elle. Rechargement 10 minutes.
-* **Plan transmis** : une fois par épisode, elle envoie la position de son pion à un membre de la Guilde qu'elle connaît.
-
-#### Spécificités
-
-* **Manque de confiance** : si elle prend plus de 3 cœurs de dégâts en moins de 10 secondes, elle panique et perd son pion jusqu'à l'épisode suivant.
-* Elle connaît le pseudo de Francis.
+* **Stratège** : les alliés de la Guilde qu'elle connaît ont +10 % de dégâts à moins de 15 blocs d'elle.
 
 #### Éveil
 
-1. Faire 3 Analyses → 1 pomme d'or.
-2. Un Plan transmis suivi, dans le même épisode, d'un kill de la Guilde sur la cible → **Little Women** : deux pions par épisode.
+* **Objectif** : utiliser 3 Analyses → **Récompense** : +2 cœurs permanents.
+
+#### Conseil
+
+Reste près de tes alliés : le Stratège les rend plus dangereux. Une Analyse avant une embuscade te dit si tu fonces vers un piège.
