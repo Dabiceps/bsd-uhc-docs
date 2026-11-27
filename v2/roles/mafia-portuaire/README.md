@@ -1,5 +1,5 @@
 ---
-description: Une des plus grandes organisations criminelles de Yokohama : elle règne sur le port, dans l'ombre.
+description: "Une des plus grandes organisations criminelles de Yokohama : elle règne sur le port, dans l'ombre."
 ---
 
 # Mafia Portuaire
