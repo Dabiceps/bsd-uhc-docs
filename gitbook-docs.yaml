@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Bungou Stray Dogs UHC
+  structure:
+    - type: space
+      key: space-1
+      title: Archive (saisons 1 à 3)
+      path: archive
+      content:
+        directory: ./archive
+    - type: space
+      key: space-2
+      title: Saisons 1 à 5 (V2)
+      path: v2
+      default: true
+      content:
+        directory: ./v2
